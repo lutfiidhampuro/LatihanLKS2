@@ -86,7 +86,7 @@ namespace LatihanLKS2
 
         private void dgvData_CellClick(object sender, DataGridViewCellEventArgs e)
         {
-            if (e.RowIndex == 0) 
+            if (e.RowIndex >= 0) 
             {
                 selectedId = (int)dgvData.Rows[e.RowIndex].Cells["Id"].Value;
                 tbName.Text = dgvData.Rows[e.RowIndex].Cells["Name"].Value.ToString();

@@ -10,11 +10,11 @@ using System.Windows.Forms;
 
 namespace LatihanLKS2
 {
-    public partial class Form1 : Form
+    public partial class FormLogin : Form
     {
         public static string name;
         private DatabaseDataContext db = new DatabaseDataContext();
-        public Form1()
+        public FormLogin()
         {
             InitializeComponent();
         }
@@ -50,7 +50,7 @@ namespace LatihanLKS2
 
         private void Form1_Load(object sender, EventArgs e)
         {
-            tbName.Text = "Kuri";
+            tbName.Text = "Purwanto";
             tbPassword.Text = "admin123";
         }
     }
